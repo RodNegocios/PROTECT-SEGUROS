@@ -8,4 +8,4 @@ Abra o domínio e recarregue /#seguros. As seções usam âncoras. Não há depe
 
 Para testar localmente use `python3 -m http.server 8000`. Para atualizar o pacote após alterações, execute `zip -r -FS hostinger.zip index.html assets` na raiz.
 
-Marca e retrato fornecidos pela Protects. Foto da família gerada por IA. Fotos de [casa](https://images.unsplash.com/photo-1568605114967-8130f3a36994), [corrida](https://images.unsplash.com/photo-1552674605-db6ffd4facb5) e [caminhão](https://images.unsplash.com/photo-1519003722824-194d4455a60c) do Unsplash. Licença da fonte Inter em assets/LICENSE.txt.
+Marca e retrato fornecidos pela Protects. Imagens da família, do carro e do produtor rural geradas por IA. As duas últimas foram inspiradas nas campanhas da Protects. Fotos de [casa](https://images.unsplash.com/photo-1568605114967-8130f3a36994), [corrida](https://images.unsplash.com/photo-1552674605-db6ffd4facb5) e [caminhão](https://images.unsplash.com/photo-1519003722824-194d4455a60c) do Unsplash. Licença da fonte Inter em assets/LICENSE.txt.

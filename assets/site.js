@@ -19,8 +19,7 @@ document.addEventListener('keydown', event => {
 })
 const controls = document.querySelector('.controls')
 const scene = document.querySelector('.scene')
-const cards = document.querySelectorAll('article')
-const names = ['Seguro de Vida','Seguro Residencial','Seguro Caminhão','Acidentes pessoais']
+const cards = document.querySelectorAll('#seguros article')
 let index = 0
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 controls.hidden = false
@@ -30,8 +29,8 @@ function changeSlide(step) {
   const photo = card.querySelector('img')
   scene.srcset = photo.srcset
   scene.src = photo.src
-  scene.dataset.slide = index
-  document.querySelector('.actions b').textContent = names[index]
+  scene.dataset.slide = card.id
+  document.querySelector('.actions b').textContent = card.querySelector('h3').textContent
   document.querySelector('.actions a').href = card.querySelector('a').href
   if (!reduced.matches && scene.animate)
     scene.animate([{opacity:.65,transform:'scale(1.025)'},{opacity:1,transform:'scale(1)'}],500)
